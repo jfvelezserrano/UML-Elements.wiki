@@ -1,1 +1,4 @@
-Welcome to the UML-Elements wiki!
+# Index
+* Installation
+* User manual
+* Shape design
