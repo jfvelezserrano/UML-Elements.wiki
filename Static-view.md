@@ -1,6 +1,4 @@
-# Static view
-
-## Class shape
+# Class shape
 The class shape results from grouping three rectangles, but you can use it as a group without the necessity of entering into the group. You can reshape this shape horizontally and vertically, but when you resize it vertically the properties area is the only one that change. So:
 
 * The upper rectangle, corresponding to the name of the class, is configured to grow vertically when you write text into it. The vertical size of this rectangle does not change when you change the size of the group.
