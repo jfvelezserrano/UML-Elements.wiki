@@ -10,7 +10,8 @@ The paragraphs corresponding to properties and methods has a tab, defined to 0.5
 
 As can be view in the image, to allow the connection of UML edges in a not overlapping way, the class shape has several additional **glue points**.
 
-![image](https://user-images.githubusercontent.com/655188/202663511-959ff819-5a75-414d-90ed-2bb84e287c37.png)
+![image](https://user-images.githubusercontent.com/655188/202663978-daf1f3b1-8dc9-4201-a0d0-6e69d6d6898d.png)
+
 
 
 
