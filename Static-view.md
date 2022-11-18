@@ -1,9 +1,15 @@
 # Class shape
+
 The class shape results from grouping three rectangles, but you can use it as a group without the necessity of entering into the group. You can reshape this shape horizontally and vertically, but when you resize it vertically the properties area is the only one that change. So:
 
-* The upper rectangle, corresponding to the name of the class, is configured to grow vertically when you write text into it. The vertical size of this rectangle does not change when you change the size of the group.
-* The lower rectangle, corresponding to the methods of the class, also is configured to grow vertically when you write text into it. The vertical size of this rectangle does not change when you change the size of the group.
-* The middles rectangle, corresponding to the properties of the class, does not grow when you write text into it. So, you have to resize the whole shape to adjust the size of this rectangle. The size of the properties rectangle is the only one that change when you resize the shape.
+* Respect the name of the class, **the upper rectangle is configured to grow vertically when you write text** into it. The vertical size of this rectangle does not change when you change the size of the group.
+* Respect the method zone, **the lower rectangle also is configured to grow vertically when you write text** into it. The vertical size of this rectangle does not change when you change the size of the group.
+* Respect to the properties area, the middle rectangle does not grow when you write text into it. So, **you have to resize the whole shape to adjust the size of the property area**. The size of the properties rectangle is the only one that change when you resize the shape.
 
-![image](https://user-images.githubusercontent.com/655188/202414546-735adfe6-2cbe-4036-b366-233e1121e884.png)
+The paragraphs corresponding to properties and methods has a tab, defined to 0.5 cm, to allow the alignment of the identifiers after the visibility adornment (public, private...).
+
+As can be view in the image, to allow the connection of UML edges in a not overlapping way, the class shape has several additional **glue points**.
+
+![image](https://user-images.githubusercontent.com/655188/202661012-5f097971-2639-492c-8c03-d206091b4bc7.png)
+
 
