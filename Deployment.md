@@ -10,13 +10,14 @@
 ## To publish a new release
 After several commits perhaps you want to create and publish a new extension release. To do that:
 
-- Generate the extension using ./create_extension.sh
-- Test the generated OXT file to libreoffice/extensions web
-- Upload the generated OXT file to libreoffice/extensions web
-- Modify the update.xml file of ~/Dev/UML-Elements to point to the new OXT file that is in libreoffice/extensions.
-- Commit and push the changes to GitHub.
-- Remove the extension from Libreoffice using Tools/Extension manager menu of any Libreoffice application.
-- Install the previous version of the extension.
-- Test to update to the new version from Tools/Extension manager menu of any Libreoffice application.
+1. Generate the extension using ./create_extension.sh
+2. Test the generated OXT file. To do that, remove the extension from Libreoffice using Tools/Extension manager menu of any Libreoffice application and install the new generated one.
+3. Repeat from step 1 until you are sure that all works correctly.
+4. Once you are sure that the new extension works, upload the generated OXT file to libreoffice/extensions web
+5. Modify the update.xml file of ~/Dev/UML-Elements to point to the new OXT file that is in libreoffice/extensions.
+6. Commit and push the changes to GitHub.
+7. Remove the extension from Libreoffice using Tools/Extension manager menu of any Libreoffice application.
+8. Install the previous version of the extension formlibreoffice/extensions.
+9. Test to update to the new version from Tools/Extension manager menu of any Libreoffice application.
 
 
