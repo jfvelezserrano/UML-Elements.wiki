@@ -8,3 +8,4 @@
   * Management model view
   * Use case view
 * Shape design
+  * Deployment
