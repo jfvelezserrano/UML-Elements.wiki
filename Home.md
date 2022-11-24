@@ -1,11 +1,11 @@
 # Index
 * Installation
 * User guide
-  * Static view
-  * Interaction view
+  * [Static view](https://github.com/jfvelezserrano/UML-Elements/wiki/Static-view)
+  * [Interaction view](https://github.com/jfvelezserrano/UML-Elements/wiki/Interaction-view)
   * Design view
   * Activity view
   * Management model view
   * Use case view
 * Shape design
-  * Deployment
+  * [Deployment](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment)
