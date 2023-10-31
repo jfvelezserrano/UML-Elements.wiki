@@ -5,6 +5,7 @@
   * [Interaction view](https://github.com/jfvelezserrano/UML-Elements/wiki/Interaction-view)
   * Design view
   * [Activity view](https://github.com/jfvelezserrano/UML-Elements/wiki/Activity-view)
+  * [Deployment diagram](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment-view)
   * Management model view
   * Use case view
 * Shape design
