@@ -4,7 +4,7 @@
 3. Generate the extension using ./create_extension.sh from ~/Dev/UML-Elements.
 4. Install the generated OXT file using Tools/Extension manager menu of any Libreoffice application.
 5. Modify the gallery from any Libreoffice application.
-6. Copy files from "~/.config/libreoffice/4/user/uno_packages/cache/uno_packages/[rand_tmp_directory]/UML_Elements-[version]/gallery" to "~/[YouDevDirectory]/UML-Elements/Extension/gallery" and commit you changes to you local git (with "add -u" and "commit").
+6. Copy files from "\~/.config/libreoffice/4/user/uno_packages/cache/uno_packages/[rand_tmp_directory]/UML_Elements-[version]/gallery" to "\~/[YouDevDirectory]/UML-Elements/Extension/gallery" and commit you changes to you local git (with "add -u" and "commit").
 7. Repeat from step 5 until you complete the new release. 
 
 ## To publish a new release:
