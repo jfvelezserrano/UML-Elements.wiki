@@ -12,11 +12,11 @@ After several commits perhaps you want to create and publish a new extension rel
 
 1. Generate the extension using ./create_extension.sh
 2. Remove the extension from Libreoffice using Tools/Extension manager menu of any Libreoffice application and install the new generated one.
-3. Test the generated OXT file. And go to step 5 of "How modify this extension" if anything does not work as expected.
+3. Test the generated OXT file.
 3. Repeat from step 1 until you are sure that all works correctly.
 4. Once you are sure that the new extension works, upload the generated OXT file to libreoffice/extensions web
 5. Modify the "update.xml" file of "\~/[YouDevDirectory]/UML-Elements" to point to the new OXT file that is in libreoffice/extensions.
-6. Commit and push the changes to GitHub.
+6. Commit and push the changes to GitHub. Then you have to wait a pair of hours, until the link to the raw update.xml file were updated. This link is used from "description.xml" and has been created using raw.githubusercontent.com.
 7. Remove the extension from Libreoffice using Tools/Extension manager menu of any Libreoffice application.
 8. Install the previous version of the extension form libreoffice/extensions.
 9. Test to update to the new version from Tools/Extension manager menu of any Libreoffice application.
