@@ -1,5 +1,5 @@
 # Index
-* Installation
+* [Installation](https://github.com/jfvelezserrano/UML-Elements/wiki/How-to-Install-the-UML%E2%80%90Elements-Extension-in-LibreOffice)
 * User guide
   * [Static view](https://github.com/jfvelezserrano/UML-Elements/wiki/Static-view)
   * [Interaction view](https://github.com/jfvelezserrano/UML-Elements/wiki/Interaction-view)
