@@ -5,5 +5,4 @@ Steps to Install UML-Elements:
 1. In the Extensions dialog that appears, click Get more extensions online... or visit [LibreOffice Extensions](https://extensions.libreoffice.org/) directly.
 1. On the LibreOffice Extensions website, search for UML-Elements and download the latest version. You will get an OXT file named UML_Elements-version.oxt.
 1. Back in the Extensions dialog, click the Add button and select the OXT file you downloaded in Step 4.
-Using UML-Elements
 You can now access UML-Elements from the gallery sidebar. To open the gallery window, click View > Gallery in the menu bar of Libreoffice.
