@@ -19,3 +19,5 @@ UML-Elements includes several shapes for links between different elements, such 
 Connectors allow you to reorganize the positions of diagram shapes without having to manually adjust the connecting lines. For each UML diagram type, UML-Elements sets a default connector type (line, straight, curved, etc.).
 
 However, you can always change the connector type by right-clicking the connector, selecting Connector, and choosing a different type from the contextual menu.
+
+![image](https://github.com/user-attachments/assets/c726aab0-3f3f-415f-a11b-a403a3581719)
