@@ -8,5 +8,5 @@
   * [Deployment diagram](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment-view)
   * [Management model view](https://github.com/jfvelezserrano/UML-Elements/wiki/Management-model-view)
   * [Use case view](https://github.com/jfvelezserrano/UML-Elements/wiki/Use-Case-view)
-* Shape design
+* Instructions for shape designers
   * [Deployment](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment)
