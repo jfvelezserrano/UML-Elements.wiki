@@ -12,6 +12,10 @@ As can be view in the image, to allow the connection of UML edges in a not overl
 
 ![image](https://user-images.githubusercontent.com/655188/202663978-daf1f3b1-8dc9-4201-a0d0-6e69d6d6898d.png)
 
+# Connectors
 
+UML-Elements includes several shapes for links between different elements, such as objects, classes, components, and artifacts. These links typically use LibreOffice connectors, which are a special type of line that maintains the connection between shapes even when you move them.
 
+Connectors allow you to reorganize the positions of diagram shapes without having to manually adjust the connecting lines. For each UML diagram type, UML-Elements sets a default connector type (line, straight, curved, etc.).
 
+However, you can always change the connector type by right-clicking the connector, selecting Connector, and choosing a different type from the contextual menu.
