@@ -20,4 +20,5 @@ Connectors allow you to reorganize the positions of diagram shapes without havin
 
 However, you can always change the connector type by right-clicking the connector, selecting Connector, and choosing a different type from the contextual menu.
 
-![image](https://github.com/user-attachments/assets/c726aab0-3f3f-415f-a11b-a403a3581719)
+![image](https://github.com/user-attachments/assets/75ec2be9-c459-4d71-aa97-c3ae37ba6ea1)
+
