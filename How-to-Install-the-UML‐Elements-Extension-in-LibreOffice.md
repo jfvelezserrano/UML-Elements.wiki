@@ -9,7 +9,7 @@ One you have Libreoffice installed in your computer, the following steps allow y
 1. Back in the Extensions dialog, click the Add button and select the OXT file you downloaded in Step 4.
 1. Restart Libreoffice.
 
-![image](https://github.com/user-attachments/assets/46b73f10-5b7f-4c34-a71f-ddd17f7044e3)
+![image](https://github.com/user-attachments/assets/20222c92-8701-4bb0-9c98-d9063d41a6a0)
 
 Now, you can now access UML-Elements from the gallery sidebar of Libreoffice. If closed, to open the gallery window, click "View > Gallery" in the menu bar of Libreoffice.
 
