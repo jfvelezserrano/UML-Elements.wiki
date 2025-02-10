@@ -10,6 +10,8 @@ The Static View gallery provides various class shapes, including:
 * Classes with generic types
 * Object shapes
 
+![image](https://github.com/user-attachments/assets/5e839e26-84c6-43f7-9455-15f421787737)
+
 Choosing the right shape from the gallery is essential because you cannot change the type of a shape after selecting it. If you choose the wrong shape, you'll need to recreate it and re-enter the content in a new shape.
 
 ## About the behavior of the class shape
