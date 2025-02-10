@@ -8,7 +8,9 @@ The Static View gallery provides various class shapes, including:
 * Classes with only attributes or only methods
 * Classes without attributes or methods
 * Classes with generic types
+* Interfaces
 * Object shapes
+* Comments
 
 ![image](https://github.com/user-attachments/assets/5e839e26-84c6-43f7-9455-15f421787737)
 
@@ -50,3 +52,4 @@ However, you can always change the connector type by right-clicking the connecto
 
 ![image](https://github.com/user-attachments/assets/75ec2be9-c459-4d71-aa97-c3ae37ba6ea1)
 
+Finally, to set the multiplicity of an association you can use the multiplicity label contained in the gallery.
