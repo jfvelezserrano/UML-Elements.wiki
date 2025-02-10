@@ -42,7 +42,7 @@ The Static View gallery provides various links shapes, including:
 
 ![image](https://github.com/user-attachments/assets/122c5368-be8c-4d8e-8d3e-06ea7df6f136)
 
-As always, you can drag and drop a link shape from the gallery to the drawing panel. After that, you can connect the link to the shapes that it join.
+As always, you can drag and drop a link shape from the gallery to the drawing panel. After that, you can connect the link to the shapes that it join using their glue-points.
 
 ![image](https://github.com/user-attachments/assets/696069ed-d13e-4d53-aa9d-e0fc0bfbd8ae)
 
