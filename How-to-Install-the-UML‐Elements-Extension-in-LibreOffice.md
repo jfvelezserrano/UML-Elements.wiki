@@ -12,3 +12,5 @@ One you have Libreoffice installed in your computer, the following steps allow y
 ![image](https://github.com/user-attachments/assets/46b73f10-5b7f-4c34-a71f-ddd17f7044e3)
 
 Now, you can now access UML-Elements from the gallery sidebar of Libreoffice. If closed, to open the gallery window, click "View > Gallery" in the menu bar of Libreoffice.
+
+![image](https://github.com/user-attachments/assets/86245a0e-804e-44c6-8bf3-a5637142f9d9)
