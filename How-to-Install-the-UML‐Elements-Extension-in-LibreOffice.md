@@ -1,6 +1,6 @@
 UML-Elements is a gallery extension for LibreOffice. To use it, you need to have LibreOffice installed on your computer. You can install LibreOffice on Windows, Mac, and Linux by downloading it from the [LibreOffice website](https://es.libreoffice.org/) or from your distribution's repository if you are using Linux.
 
-One you have Libreoffice installed in yur computer, the following steps allow you to Install UML-Elements:
+One you have Libreoffice installed in your computer, the following steps allow you to Install UML-Elements:
 
 1. Open any LibreOffice application (for example, Draw).
 1. Click Tools > Extensions in the menu bar.
