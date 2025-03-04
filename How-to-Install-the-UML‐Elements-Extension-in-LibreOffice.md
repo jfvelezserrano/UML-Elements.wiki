@@ -9,6 +9,8 @@ One you have Libreoffice installed in your computer, you can install UML Element
 3. In the window that appears, type "UML" in the search field.
 4. Click the Install button.
 
+![Add more gallery via extension button](https://github.com/user-attachments/assets/8357135b-33af-4f6c-8701-639d7bd05e12)
+
 ## Installing from the Extensions site of Libreoffice
 
 1. Open any LibreOffice application (for example, Draw).
