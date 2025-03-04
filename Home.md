@@ -9,4 +9,4 @@
   * [Management model view](https://github.com/jfvelezserrano/UML-Elements/wiki/Management-model-view)
   * [Use case view](https://github.com/jfvelezserrano/UML-Elements/wiki/Use-Case-view)
 * Instructions for shape designers
-  * [Deployment](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment)
+  * [How to deploy a new version of UML Elements](https://github.com/jfvelezserrano/UML-Elements/wiki/Deployment)
